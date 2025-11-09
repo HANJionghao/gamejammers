@@ -1,0 +1,5 @@
+{
+  "name": "Vibe Coding Tool",
+  "description": "A chat-driven, multi-role AI collaborative platform for creating HTML games from concept to interactive prototype. Simulate a development team with a PM, Designer, Programmer, and Artist to build your game through conversation.",
+  "requestFramePermissions": []
+}
